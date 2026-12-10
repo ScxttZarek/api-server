@@ -1,10 +1,20 @@
+<div align="center">
+
+<img src="https://img.shields.io/badge/Backend%20%C2%B7%20REST-F97316?style=for-the-badge" alt="Backend · REST">
+
 # API Server
+
+**API REST de itens com validação e documentação interativa.**
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.111.0-green)](https://fastapi.tiangolo.com/)
 [![Uvicorn](https://img.shields.io/badge/Uvicorn-0.30.1-yellow)](https://www.uvicorn.org/)
 
-API REST completa para CRUD de itens usando FastAPI e Pydantic.
+[Portfólio de OHenrique](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/api-server)
+
+</div>
+
+---
 
 ## 🚀 Funcionalidades
 
@@ -46,3 +56,7 @@ Acesse `http://localhost:8000/docs` para a documentação Swagger.
 ## 📄 Licença
 
 MIT
+
+---
+
+<div align="center">Projeto de <a href="https://github.com/ScxttZarek">OHenrique / ScxttZarek</a></div>
