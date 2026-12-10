@@ -6,7 +6,7 @@
 
 **API REST de itens com validação e documentação interativa.**
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org/)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.111.0-green)](https://fastapi.tiangolo.com/)
 [![Uvicorn](https://img.shields.io/badge/Uvicorn-0.30.1-yellow)](https://www.uvicorn.org/)
 
@@ -52,6 +52,12 @@ Acesse `http://localhost:8000/docs` para a documentação Swagger.
   "price": 4500.0
 }
 ```
+
+## ⚠️ Ambiente de demonstração
+
+- Use Python 3.9 ou superior: o código usa a anotação `dict[int, Item]`.
+- A API não possui autenticação e seus dados ficam apenas na memória do processo; reiniciar o servidor perde os itens.
+- O comando com `--reload` é para desenvolvimento local. Não exponha esta API à internet nem a utilize com dados sensíveis sem implementar autenticação, autorização e persistência.
 
 ## 📄 Licença
 
