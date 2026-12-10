@@ -10,7 +10,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.111.0-green)](https://fastapi.tiangolo.com/)
 [![Uvicorn](https://img.shields.io/badge/Uvicorn-0.30.1-yellow)](https://www.uvicorn.org/)
 
-[Portfólio de OHenrique](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/api-server)
+[Portfólio de ScxttZarek](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/api-server)
 
 </div>
 
@@ -59,4 +59,4 @@ MIT
 
 ---
 
-<div align="center">Projeto de <a href="https://github.com/ScxttZarek">OHenrique / ScxttZarek</a></div>
+<div align="center">Projeto de <a href="https://github.com/ScxttZarek">ScxttZarek</a></div>
